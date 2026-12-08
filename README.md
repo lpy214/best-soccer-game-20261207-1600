@@ -1,8 +1,20 @@
 # Lantern Yard Football
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/lpy214/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/lpy214/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 Five-a-side soccer under the floodlights: the **Amber Foxes** vs the
 **Teal Herons**, three minutes, most goals wins. A complete, original
 browser game — no libraries, no network requests, no build step.
+
+## Run it
+
+```sh
+python3 -m http.server --directory game 8080
+```
+
+Then open http://localhost:8080. See the [bounty page](https://make.fun/bounty/best-soccer-game-20261207-1600) for the competition details.
 
 ## Play
 
@@ -47,3 +59,7 @@ clock runs down to full time.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=g0cnq9c3&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>

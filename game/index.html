@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Yard Football — five-a-side under the floodlights</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="game" aria-label="Lantern Yard Football: five-a-side soccer. Move with WASD, sprint with Shift, pass by clicking, shoot with Space."></canvas>
+
+<div id="scoreboard" aria-live="polite">
+  <span class="team foxes">Amber Foxes</span>
+  <span id="score">FOX 0 – 0 HER</span>
+  <span class="team herons">Teal Herons</span>
+  <span id="clock">3:00</span>
+</div>
+
+<div id="staminaRow">
+  <span class="staminaLabel">Sprint</span>
+  <div id="staminaBar"><div id="staminaFill"></div></div>
+</div>
+
+<div id="hint">Press Enter or click to kick off</div>
+
+<div id="goalBanner" role="status"></div>
+
+<div id="title">
+  <div class="panel">
+    <h1>Lantern Yard<br>Football</h1>
+    <p class="tagline">Five-a-side under the floodlights.<br>Amber Foxes vs Teal Herons — three minutes, most goals wins.</p>
+    <ul class="controls">
+      <li><b>WASD / arrows</b> — move</li>
+      <li><b>Shift</b> — sprint (watch your stamina)</li>
+      <li><b>Click</b> — pass toward the pointer</li>
+      <li><b>Space</b> — hold to charge, release to shoot</li>
+      <li><b>Z</b> — tackle &nbsp;·&nbsp; <b>Q</b> — switch player</li>
+      <li><b>P</b> — pause &nbsp;·&nbsp; <b>M</b> — mute &nbsp;·&nbsp; <b>R</b> — restart</li>
+    </ul>
+    <p class="kickoff">Press <b>Enter</b> or click to kick off</p>
+  </div>
+</div>
+
+<div id="fulltime">
+  <div class="panel">
+    <h2>Full time</h2>
+    <p id="fulltimeText"></p>
+    <p class="kickoff">Press <b>R</b> to play again</p>
+  </div>
+</div>
+
+<div id="paused">Paused</div>
+
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/kickoff.js"></script>
+</body>
+</html>
